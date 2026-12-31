@@ -8,22 +8,22 @@
 
 <p align="center"><a href="https://paypal.me/geargambit"><img src="images/donate.png" alt="Buck me on PayPal" height="60"></a></p>
 
-<p align="center"><sub>Yes, my PayPal is @geargambit, the same name as my <a href="https://www.youtube.com/@GearGambit">YouTube channel</a>.</sub></p>
+<p align="center"><sub>Yes, my PayPal is <a href="https://paypal.me/geargambit">@geargambit</a>, the same name as my <a href="https://www.youtube.com/@GearGambit">YouTube channel</a>.</sub></p>
 
-<h2 align="center"><img src="images/headings/park-features-shadow.png" alt="Park Features" height="47"></h2>
+<h2 align="center"><img src="images/headings/park-features.png" alt="Park Features" height="34"></h2>
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="images/coasters.jpg" alt="Coasters" width="100%"><h3><img src="images/headings/coasters-shadow.png" alt="Coasters" height="33"></h3><p>Draw the track freely or use ready-made elements. Trains follow real physics, so a bad design can stall, crash, or throw people out.</p></td>
-<td width="50%" valign="top"><img src="images/water-parks.jpg" alt="Water parks" width="100%"><h3><img src="images/headings/water-parks-shadow.png" alt="Water parks" height="33"></h3><p>Pools in any shape, wave pools, lazy rivers, and 7 types of water slide.</p></td>
+<td width="50%" valign="top"><img src="images/coasters.jpg" alt="Coasters" width="100%"><h3><img src="images/headings/coasters.png" alt="Coasters" height="24"></h3><p>Draw the track freely or use ready-made elements. Trains follow real physics, so a bad design can stall, crash, or throw people out.</p></td>
+<td width="50%" valign="top"><img src="images/water-parks.jpg" alt="Water parks" width="100%"><h3><img src="images/headings/water-parks.png" alt="Water parks" height="24"></h3><p>Pools in any shape, wave pools, lazy rivers, and 7 types of water slide.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="images/flat-rides.jpg" alt="Flat rides" width="100%"><h3><img src="images/headings/flat-rides-shadow.png" alt="Flat rides" height="33"></h3><p>24 of them, from the Carousel and Ferris Wheel to the Drop Tower, Reverse Bungee, and Surf Machine.</p></td>
-<td width="50%" valign="top"><img src="images/track-editor.jpg" alt="Track editor" width="100%"><h3><img src="images/headings/track-editor-shadow.png" alt="Track editor" height="33"></h3><p>Test a ride, see the g-forces, then open it.</p></td>
+<td width="50%" valign="top"><img src="images/flat-rides.jpg" alt="Flat rides" width="100%"><h3><img src="images/headings/flat-rides.png" alt="Flat rides" height="24"></h3><p>24 of them, from the Carousel and Ferris Wheel to the Drop Tower, Reverse Bungee, and Surf Machine.</p></td>
+<td width="50%" valign="top"><img src="images/track-editor.jpg" alt="Track editor" width="100%"><h3><img src="images/headings/track-editor.png" alt="Track editor" height="24"></h3><p>Test a ride, see the g-forces, then open it.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="images/park-management.jpg" alt="Park management" width="100%"><h3><img src="images/headings/park-management-shadow.png" alt="Park management" height="33"></h3><p>Set prices, hire staff, run ads, and refurbish worn rides. The city earns the tax.</p></td>
-<td width="50%" valign="top"><img src="images/on-board.jpg" alt="On board" width="100%"><h3><img src="images/headings/on-board-shadow.png" alt="On board" height="33"></h3><p>Ride along in first person and switch seats, cars, and trains on the way.</p></td>
+<td width="50%" valign="top"><img src="images/park-management.jpg" alt="Park management" width="100%"><h3><img src="images/headings/park-management.png" alt="Park management" height="24"></h3><p>Set prices, hire staff, run ads, and refurbish worn rides. The city earns the tax.</p></td>
+<td width="50%" valign="top"><img src="images/on-board.jpg" alt="On board" width="100%"><h3><img src="images/headings/on-board.png" alt="On board" height="24"></h3><p>Ride along in first person and switch seats, cars, and trains on the way.</p></td>
 </tr>
 </table>
 
@@ -31,7 +31,7 @@
 
 <p align="center">Needs only the base game, no DLC.</p>
 
-<h2 align="center"><img src="images/headings/ride-lineup-shadow.png" alt="Ride Lineup" height="47"></h2>
+<h2 align="center"><img src="images/headings/ride-lineup.png" alt="Ride Lineup" height="34"></h2>
 
 | | |
 |---|---|
@@ -42,7 +42,7 @@
 | **Transport** | Park Train, Monorail, and Sky Ride |
 | **Stalls** | Food, drinks, souvenirs, first aid, restrooms, and changing rooms |
 
-<h2 align="center"><img src="images/headings/roadmap-shadow.png" alt="Roadmap" height="47"></h2>
+<h2 align="center"><img src="images/headings/roadmap.png" alt="Roadmap" height="34"></h2>
 
 * Import coasters from other games on your computer, like Roller Coaster Tycoon 2/3, Planet Coaster 2, and Parkitect
 * More rides and special pieces
