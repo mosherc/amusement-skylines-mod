@@ -42,6 +42,6 @@
 | **Transport** | Park Train, Monorail, and Sky Ride |
 | **Stalls** | Food, drinks, souvenirs, first aid, restrooms, and changing rooms |
 
-<p align="center"><sub>No assets come from other games or from roller coaster makers or parks. All meshes and textures are original or original recreations.</sub></p>
+<p align="center"><sub>No assets come from other games or from roller coaster makers or parks. All meshes and textures are original assets and merely resemble real-world objects.</sub></p>
 
 <p align="center"><sub>Cities: Skylines 2 is a game by Colossal Order and Paradox Interactive. This mod is made by a fan and is not connected to them or to any ride manufacturer.</sub></p>
