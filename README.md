@@ -10,7 +10,7 @@
 
 <p align="center"><sub>Yes, my PayPal is <a href="https://paypal.me/geargambit">@geargambit</a>, the same name as my <a href="https://www.youtube.com/@GearGambit">YouTube channel</a>.</sub></p>
 
-<h2 align="center"><img src="images/headings/park-features-flat.png" alt="Park Features" height="34"></h2>
+<h2 align="center"><img src="images/headings/park-features-wide.png" alt="Park Features" height="44"></h2>
 
 <table>
 <tr>
@@ -31,7 +31,7 @@
 
 <p align="center">Needs only the base game, no DLC.</p>
 
-<h2 align="center"><img src="images/headings/ride-lineup-flat.png" alt="Ride Lineup" height="34"></h2>
+<h2 align="center"><img src="images/headings/ride-lineup-wide.png" alt="Ride Lineup" height="44"></h2>
 
 | | |
 |---|---|
@@ -42,7 +42,7 @@
 | **Transport** | Park Train, Monorail, and Sky Ride |
 | **Stalls** | Food, drinks, souvenirs, first aid, restrooms, and changing rooms |
 
-<h2 align="center"><img src="images/headings/roadmap-flat.png" alt="Roadmap" height="34"></h2>
+<h2 align="center"><img src="images/headings/roadmap-wide.png" alt="Roadmap" height="44"></h2>
 
 * Import coasters from other games on your computer, like Roller Coaster Tycoon 2/3, Planet Coaster 2, and Parkitect
 * More rides and special pieces
