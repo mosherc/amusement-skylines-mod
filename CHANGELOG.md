@@ -1,5 +1,13 @@
 # Version history
 
+## 0.1.1
+
+* See your ride's thumbnail before you make a mod from it, and retake it if you want another view
+* The thumbnail now has the ride's name on it
+* A new picture guide shows how to upload your ride
+* Fixed: a ride made into a mod could not be uploaded
+* Fixed: a comma in a ride's name opened the wrong folder
+
 ## 0.1.0
 
 The first release!
