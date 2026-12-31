@@ -6,9 +6,9 @@
 
 <p align="center">Build roller coasters piece by piece, put them in a park with rides, pools, and stalls, and let the people of your city pay to get in. They walk to the gate, wait in line, ride, eat, and go home. You can ride along.</p>
 
-<p align="center"><a href="https://paypal.me/geargambit"><img src="donate.png" alt="Buck me on PayPal" height="48"></a></p>
+<p align="center"><a href="https://paypal.me/geargambit"><img src="donate.png" alt="Buck me on PayPal" height="60"></a></p>
 
-<p align="center"><strong>Yes, that is me!</strong> I am also known as <strong>Gear Gambit</strong>, so the Gear Gambit PayPal is the right one.</p>
+<p align="center"><sub>Yes, Gear Gambit is me, the same as my <a href="https://www.youtube.com/@GearGambit">YouTube channel</a>.</sub></p>
 
 <h2 align="center">In the park</h2>
 
