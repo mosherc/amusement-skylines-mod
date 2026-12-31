@@ -6,7 +6,7 @@
 
 <p align="center">Build roller coasters piece by piece, put them in a park with rides, pools, and stalls, and let the people of your city pay to get in. They walk to the gate, wait in line, ride, eat, and go home. You can ride along.</p>
 
-<p align="center"><a href="https://paypal.me/geargambit"><img src="donate.png" alt="Buck me on PayPal" height="60"></a></p>
+<p align="center"><a href="https://paypal.me/geargambit"><img src="images/donate.png" alt="Buck me on PayPal" height="60"></a></p>
 
 <p align="center"><sub>Yes, my PayPal is @geargambit, the same name as my <a href="https://www.youtube.com/@GearGambit">YouTube channel</a>.</sub></p>
 
@@ -41,6 +41,15 @@
 | **Boats** | 12 kinds for hire, from swan boats to airboats, 7 kinds of boat line, and a Party Yacht Cruise |
 | **Transport** | Park Train, Monorail, and Sky Ride |
 | **Stalls** | Food, drinks, souvenirs, first aid, restrooms, and changing rooms |
+
+<h2 align="center">Roadmap</h2>
+
+* Import coasters from other games on your computer, like Roller Coaster Tycoon 2/3, Planet Coaster 2, and Parkitect
+* More rides and special pieces
+* Parks that need power, water, and sewage from the city
+* Bug fixes
+* Copy improvements
+* Performance improvements (I have already done a ton of this but always room for more)
 
 <p align="center"><sub>No assets come from other games or from roller coaster makers or parks. All meshes and textures are original assets and merely resemble real-world objects.</sub></p>
 
