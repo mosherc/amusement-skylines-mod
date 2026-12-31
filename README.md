@@ -1,6 +1,6 @@
 # Amusement Skylines
 
-Roller coaster and water parks in Cities: Skylines 2.
+This is just the public issue repository for Amusement Skylines, a mod for Cities: Skylines 2.
 
 - [Get the mod on Paradox Mods](https://mods.paradoxplaza.com/mods/175583/Windows)
 - [Report a bug or ask for a feature](https://github.com/mosherc/amusement-skylines-mod/issues)
