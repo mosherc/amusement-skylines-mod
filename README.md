@@ -27,6 +27,8 @@ Needs only the base game, no DLC.
 
 [![Buck me on PayPal](donate.png)](https://paypal.me/geargambit)
 
+**Yes, that is me!** I am also known as **Gear Gambit**, so the Gear Gambit PayPal is the right one.
+
 ## What is in it
 
 | | |
