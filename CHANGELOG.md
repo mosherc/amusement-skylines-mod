@@ -1,5 +1,10 @@
 # Version history
 
+## 0.1.2
+
+* Go-Karts have nitrous: take the wheel and hold Shift for a burst of speed, with a flame, smoke, and speed blur
+* The tank is small and slowly fills again
+
 ## 0.1.1
 
 * See your ride's thumbnail before you make a mod from it, and retake it if you want another view
