@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://paypal.me/geargambit"><img src="donate.png" alt="Buck me on PayPal" height="60"></a></p>
 
-<p align="center"><sub>Yes, Gear Gambit is me, the same as my <a href="https://www.youtube.com/@GearGambit">YouTube channel</a>.</sub></p>
+<p align="center"><sub>Yes, my PayPal is @geargambit, the same name as my <a href="https://www.youtube.com/@GearGambit">YouTube channel</a>.</sub></p>
 
 <h2 align="center">In the park</h2>
 
