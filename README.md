@@ -23,6 +23,10 @@ Build roller coasters piece by piece, put them in a park with rides, pools, and 
 
 Needs only the base game, no DLC.
 
+## Support the mod
+
+[![Buck me on PayPal](donate.png)](https://paypal.me/geargambit)
+
 ## What is in it
 
 | | |
@@ -43,10 +47,6 @@ Needs only the base game, no DLC.
 **On board.** Ride along in first person and switch seats, cars, and trains on the way.
 
 **Sharing.** Save a coaster or water slide as a file that others can place in their city, or turn it into a mod of its own.
-
-## Support the mod
-
-[![Buck me on PayPal](donate.png)](https://paypal.me/geargambit)
 
 ## About
 
