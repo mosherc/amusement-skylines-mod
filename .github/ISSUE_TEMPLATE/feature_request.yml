@@ -1,0 +1,13 @@
+name: Feature or ride request
+description: A new ride, special piece, or anything else you would like
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Examples
+      description: A real ride, another game, pictures, or videos

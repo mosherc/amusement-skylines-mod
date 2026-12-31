@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in Amusement Skylines does not work right
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: How can I make it happen?
+      placeholder: |
+        1. Build...
+        2. Open...
+        3. See...
+  - type: dropdown
+    attributes:
+      label: What is it about?
+      options:
+        - Coaster or other track ride
+        - Water ride, pool, or slide
+        - Flat ride
+        - Boats or transport
+        - Park, guests, staff, or money
+        - Stalls or entertainers
+        - Ride camera or driving
+        - Sharing rides
+        - Something else
+  - type: input
+    attributes:
+      label: Mod version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Game version
+  - type: textarea
+    attributes:
+      label: Other mods you use
+  - type: textarea
+    attributes:
+      label: Log, screenshots, or ride file
+      description: >-
+        The log is `%LocalAppData%Low\Colossal Order\Cities Skylines II\Logs\AmusementSkylines.log`.
+        Paste that path into Explorer, then drag the file here.
