@@ -7,3 +7,5 @@ This is just the public issue repository for Amusement Skylines, a mod for Citie
 - [Talk about it on the official Subreddit](https://www.reddit.com/r/AmusementSkylines)
 - [Version history](CHANGELOG.md)
 - [Credits](CREDITS.md)
+
+[![Buck me on PayPal](donate.png)](https://paypal.me/geargambit)
