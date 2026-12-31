@@ -10,7 +10,7 @@
 
 <p align="center"><sub>Yes, my PayPal is @geargambit, the same name as my <a href="https://www.youtube.com/@GearGambit">YouTube channel</a>.</sub></p>
 
-<h2 align="center"><img src="images/headings/in-the-park.png" alt="In the park" height="34"></h2>
+<h2 align="center"><img src="images/headings/park-features.png" alt="Park Features" height="34"></h2>
 
 <table>
 <tr>
