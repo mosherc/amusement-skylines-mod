@@ -46,7 +46,6 @@
 
 * Import coasters from other games on your computer, like Roller Coaster Tycoon 2/3, Planet Coaster 2, and Parkitect
 * More rides and special pieces
-* Parks that need power, water, and sewage from the city
 * Bug fixes
 * Copy improvements
 * Performance improvements (I have already done a ton of this but always room for more)
