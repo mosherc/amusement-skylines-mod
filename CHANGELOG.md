@@ -1,5 +1,11 @@
 # Version history
 
+## 0.2.0
+
+* Parks and rides now need electricity, water, and sewage from the city (drawn from roads their paths reach), with clearer guidance in the park panel when a connection is missing
+* Shared ride mods now start their Paradox Mods titles with "Amusement Skylines Ride" so they're easier to find
+* Shared ride mods now include the last test's ratings on their page and support page-only updates
+
 ## 0.1.2
 
 * Go-Karts have nitrous: take the wheel and hold Shift for a burst of speed, with a flame, smoke, and speed blur
